@@ -16,4 +16,6 @@ The reinforcement of ISF intensifies the longer the situation persists and the h
 ````
 dura_IFS = 1 + (avg05-target_bg/target_bg) * (dura05/60) * dura_ISF_weight
 ````
-Users have the flexibility to customize their weighting using the `variable dura_ISF_weight`. It is advisable to initiate with a conservative value of 0.2. Exercise caution when considering values approaching 1.5 or higher. Setting the value to 0 effectively disables this effect. Initial suggested value: 0.2
+Users have the flexibility to customize their weighting using the `variable dura_ISF_weight`. It is advisable to initiate with a conservative value of 0.2. Exercise caution when considering values approaching 1.5 or higher. Setting the value to 0 effectively disables this effect. Initial suggested value: 0.2.
+
+<img src="https://github.com/blaqone/autoISFdocs/blob/main/dura_ISF.png" width="40%">
