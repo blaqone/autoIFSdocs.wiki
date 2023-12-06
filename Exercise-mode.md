@@ -13,7 +13,7 @@ Exercise mode was intentionally disabled in AAPS several years ago due to associ
 
 A toggle has been incorporated into the overview screen for swift activation (bottom) or deactivation (top) of the exercise mode. Alternatively, users can customize settings individually within the OpenAPS SMB menu. The pertinent settings for the exercise mode include:
 
-<img src="https://github.com/blaqone/autoISF/blob/A3.1.0.3_ai2.2.8/exercisemode1.png" width="40%">
+<img src="https://github.com/blaqone/autoIFSdocs/blob/main/exercisemode1.png" width="40%">
 
 * The parameter `high_temp_target_raises_sensitivity` (synonymous with "exercise mode") is set to false by default. When configured as true, it increases sensitivity (decreasing sensitivity ratio/ISF numbers) and decreases basal rates when the temp targets surpass 100. The greater the deviation of your temp target above 100, the more pronounced the impact on sensitivity ratios. For instance, a temp target of 120 yields a sensitivity ratio of 0.75, while a target of 140 results in a ratio of 0.6 (assuming the default `half_basal_exercise_target` is 160). Basal rates will be proportionately reduced. Refer to `half_basal_exercise_target` for additional details.
 
