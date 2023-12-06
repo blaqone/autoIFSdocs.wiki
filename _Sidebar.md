@@ -6,6 +6,7 @@
    2. [bg_ISF](https://github.com/blaqone/autoISFdocs/wiki/bg_ISF)
    3. [pp_ISF and delta_ISF](https://github.com/blaqone/autoISFdocs/wiki/pp_ISF-and-delta_ISF-determination-and-its-impact)
    4. [dura_ISF](https://github.com/blaqone/autoISFdocs/wiki/dura_ISF-determination-and-its-impact)
+   5. [Combination of factors](https://github.com/blaqone/autoISFdocs/wiki/The-combined-result-from-the-above-factors)
 
 ***
 
