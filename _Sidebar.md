@@ -4,7 +4,9 @@
 2. Main autoIFS settings
    1. [acce_ISF](https://github.com/blaqone/autoISFdocs/wiki/acce_ISF-determination-and-its-impact)
    2. [bg_ISF](https://github.com/blaqone/autoISFdocs/wiki/bg_ISF)
-   3. [pp_ISF and delta_ISF]
+   3. [pp_ISF and delta_ISF](https://github.com/blaqone/autoISFdocs/wiki/pp_ISF-and-delta_ISF-determination-and-its-impact)
+   4. [dura_ISF](https://github.com/blaqone/autoISFdocs/wiki/pp_ISF-and-delta_ISF-determination-and-its-impact)
+
 ***
 
 0. [Introduction](https://github.com/blaqone/autoIFSdocs/wiki/0.-Introduction) 
