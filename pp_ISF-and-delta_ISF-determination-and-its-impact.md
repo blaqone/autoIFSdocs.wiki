@@ -8,7 +8,8 @@ If postprandial settings are not enabled, the alternative method replicates the 
 ````
 delta_ISF = 1 + delta_ISFrange_weight * target_penalty * delta_polygon_Lookup 
 ````
+<img src="https://github.com/blaqone/autoISFdocs/blob/main/pp_ISF1.png" width="40%">
+
 To begin, set `delta_ISFrange_weight` to 0.02. Monitor responses and review the SMB-tab before cautiously considering any increase. A weight of 0 disables this contribution.
 
 <img src="https://github.com/blaqone/autoISFdocs/blob/main/pp_ISF.png" width="40%">
-<img src="https://github.com/blaqone/autoISFdocs/blob/main/pp_ISF1.png" width="40%">
