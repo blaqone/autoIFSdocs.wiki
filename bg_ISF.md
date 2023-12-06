@@ -13,4 +13,5 @@ The resulting formula is expressed as:
 bg_ISF=1+xxx_ISFrange_weight × glucose_polygon_Lookup
 ````
 In a special case where _bg_ISF < 1_ indicating a scenario below the target, ISF will be weakened. In such cases, there is no need to assess the remaining effects. Only positive acceleration suggests a milder weakening, signaling a forthcoming rise in glucose levels.
-<img src="https://github.com/blaqone/autoISFdocs/blob/main/bg_ISF.png" width="40%">
+
+<img src="https://github.com/blaqone/autoISFdocs/blob/main/bg_ISF.png" width="50%">
